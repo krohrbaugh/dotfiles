@@ -15,3 +15,13 @@ do
 done
 
 unset path_config_files
+
+# Load critical path files, which need to preempt others
+critical_path_config_files=($DOT_FILES/**/critical_path.zsh)
+
+for file in ${critical_path_config_files}
+do
+  source $file
+done
+
+unset critical_path_config_files
