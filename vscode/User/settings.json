@@ -33,4 +33,6 @@
   "security.allowedUNCHosts": [
     "beaker"
   ],
+  "python.analysis.typeCheckingMode": "standard",
+  "remote.autoForwardPortsSource": "hybrid",
 }
