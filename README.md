@@ -5,7 +5,7 @@ various examples and repositories that I've found across the web.
 
 ## Environment
 
-I am running on macOS Ventura, using zsh as my shell.
+I am running on macOS Tahoe, using zsh as my shell.
 
 ## Installation
 
