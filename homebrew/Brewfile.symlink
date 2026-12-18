@@ -57,6 +57,7 @@ cask "slack"
 mas "Annotate", id: 918207447
 
 # Gen AI
+cask "chatgpt"
 cask "claude-code"
 brew "llmfit"
 cask "unsloth"
