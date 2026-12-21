@@ -8,7 +8,6 @@ cask_args appdir: "/Applications"
 brew "mas" # Mac App Store CLI - https://github.com/mas-cli/mas
 
 # Browsers
-cask "arc" # unless system "test '[ -d /Applications/Arc.app/ ]'"
 cask "google-chrome" # unless system "test '[ -d /Applications/Google\ Chrome.app/ ]'"
 cask "firefox" # unless system "test '[ -d /Applications/Firefox.app/ ]'"
 cask "opera" # unless system "test '[ -d /Applications/Opera.app/ ]'"
