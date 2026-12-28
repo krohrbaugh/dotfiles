@@ -60,6 +60,7 @@ cask "chatgpt"
 cask "claude-code"
 brew "llmfit"
 cask "unsloth"
+cask "docker/tap/sbx"
 
 # Productivity
 cask "gimp"
